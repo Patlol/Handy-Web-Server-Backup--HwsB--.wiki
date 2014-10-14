@@ -1,3 +1,15 @@
+You disposed of a configuration file _(hwsb.conf)_ where there is more than replace the example values ​​with your values​​.
+
+You can have multiple configuration files for multiple uses on your server. **hwsb** use the default **hwsb.conf** file. If you want to use another file pass it as an argument.   
+By example for a site `./hwsb.sh site1.conf`, then to another site with different periods  `./hwsb.sh site2.conf`
+
+You can, of course, save several files directories in the same backup process by entering their paths separated by a space.
+If you used the same parameters also, you can enter the path of several sites in the same backup process.
+
+Do not type **"/"** at the end of path: `/var/log` ok, `/var/log/` NO!
+
+### Details of the configuration file
+
 * Backup period "on" or "off", empty = off
 
   1. Daily: every day, 7-day rotation   
