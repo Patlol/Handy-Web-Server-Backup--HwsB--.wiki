@@ -1,7 +1,7 @@
 # Handy web server Backup HwsB   
 Welcome to the Handy-Web-Server-Backup--HwsB-- wiki!
 
-synonimes of "handy":  
+synonymous with "handy":  
 _useful, convenient, practical, easy-to-use, well-designed, user-friendly, user-oriented, helpful, functional, serviceable_
 
 ***
