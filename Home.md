@@ -8,7 +8,7 @@ _useful, convenient, practical, easy-to-use, well-designed, user-friendly, user-
 
 ### Bash script for linux server, MySQL database, usable even with plesk. You can save backup on remote ftp server linux or unix. Tested on linux server _(Ubuntu 14.04 - Trusty)_ Ovh with Plesk and ftp server Ovh.
 
-* Fully configuramble
+* Fully configurable
 * Easy to use and cron
 * Utilities for restore and clean
 * Feedback, issues and pull requests can be submitted via GitHub are welcome
