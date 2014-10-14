@@ -20,7 +20,8 @@
 
 * Informations for database(s) backup(s) (each separated by space)   
   syntax: "name_base1 user_base1 password_base1 name_base2 user_base2 ......."   
-  _With Plesk you can use nupMysql="name_base1 admin \`cat /etc/psa/.psa.shadow\`"_ in this case don't forget the `\`` don't use `"` or `'` but `\``   
+  _With Plesk you can use nupMysql="name_base1 admin \`cat /etc/psa/.psa.shadow\`"_    
+  in this case don't forget the **`** don't use **"** or **'** but **`**   
   `nupMysql="db1 toto azerty db2 coco qwerty"`
 
 * ftp login.  
@@ -29,13 +30,13 @@
 * ftp host. (IP or domain name)   
   `ftphost="xxx.xxx.xxx.xxx"`
 
-* ftp port (if empty ftpport = 21)    
+* ftp port. (if empty ftpport = 21)    
   `ftpport=""`
 
 * ftp pass word. No space!!!   
   `ftppw="azertyqwerty"`
 
-* ftp backup root path on ftp server. Attention to the directories attributes vs user run the ftp connexion     
+* ftp backup root path on ftp server. Attention to the directories attributes vs user run the ftp connection     
   `ftproot="/uuu/vvv/www"`
 
 * Mail server name host ( if empty mailhost = /etc/hostname )    
@@ -50,3 +51,21 @@
 
 * exec sendmail path ( if empty pathsendmail = /usr/sbin/sendmail )    
   `pathsendmail=""`
+
+After these parameters, you have on the config file:
+
+`#------------------- don't edit below -----------------------#`  
+`#  Used for init or re-init the server ftp directories tree  #`  
+`#  For re-initialization delete "ftpServerInit='ok'" below   #`   
+`#     all data in the directory "ftproot" will be lost       #`  
+`#------------------------------------------------------------#`
+
+Before initialization, below this block there are nothing  
+After initialization , you have:   
+`#------------------- don't edit below -----------------------#`   
+`#  Used for init or re-init the server ftp directories tree  #`   
+`#  For re-initialization delete "ftpServerInit='ok'" below   #`    
+`#     all data in the directory "ftproot" will be lost       #`       
+`#------------------------------------------------------------#`    
+`ftpServerInit="ok"`   
+**Don't remove this latter line, otherwise hwsb reset the directory tree on the FTP server and losing backup files therein**
