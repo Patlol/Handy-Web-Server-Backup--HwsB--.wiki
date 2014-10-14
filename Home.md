@@ -6,9 +6,9 @@ _useful, convenient, practical, easy-to-use, well-designed, user-friendly, user-
 
 ***
 
-### Bash script for linux server, MySQL database, usable even with plesk. You can save backup on remote ftp server linux or unix. Tested on linux server _(Ubuntu 14.04 - Trusty)_ Ovh with Plesk and ftp server Ovh.
+**Bash script for linux server, MySQL database, usable even with plesk. You can save backup on remote ftp server linux or unix. Tested on linux server _(Ubuntu 14.04 - Trusty)_ Ovh with Plesk and ftp server Ovh.**
 
-* Fully configurable
+* [Fully configurable](https://github.com/Patlol/Handy-Web-Server-Backup--HwsB--/wiki/Fully-configurable)
 * Easy to use and cron
 * Utilities for restore and clean
 * Feedback, issues and pull requests can be submitted via GitHub are welcome
