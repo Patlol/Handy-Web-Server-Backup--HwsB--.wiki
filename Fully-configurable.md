@@ -33,7 +33,7 @@ Do not type **"/"** at the end of path: `/var/log` ok, `/var/log/` NO!
 * Informations for database(s) backup(s) (each separated by space)   
   syntax: "name_base1 user_base1 password_base1 name_base2 user_base2 ......."   
   _With Plesk you can use nupMysql="name_base1 admin \`cat /etc/psa/.psa.shadow\`"_    
-  in this case don't forget the **`** don't use **"** or **'** but **`**   
+  in this case don't forget the **\`** don't use **"** or **'** but **\`**  
   `nupMysql="db1 toto azerty db2 coco qwerty"`
 
 * ftp login.  
